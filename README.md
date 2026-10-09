@@ -15,6 +15,8 @@
 - **Auto Dashboard Generator**: Automatically create comprehensive dashboards
 - **Query History**: Track and reuse past queries
 - **Insight Generator**: AI-powered insights and suggested next questions
+
+### Planned
 - **Multi-CSV Support**: Join and analyze multiple datasets
 - **Simple Forecasting**: Time-series predictions
 
@@ -22,7 +24,7 @@
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Nailfaaz/datachat.git
 cd datachat
 ```
 
